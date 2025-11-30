@@ -47,4 +47,4 @@ ODM_MANIFEST_DN_FILES := $(DEVICE_PATH)/sku/manifest_dn.xml
 ODM_MANIFEST_N_FILES := $(DEVICE_PATH)/sku/manifest_n.xml
 
 # inherit from the proprietary version
-include vendor/motorola/bangkk/BoardConfigVendor.mk
+-include vendor/motorola/bangkk/BoardConfigVendor.mk
