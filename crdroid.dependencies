@@ -1,0 +1,26 @@
+[
+  {
+    "repository": "samw662/android_device_motorola_sm6375-common",
+    "target_path": "device/motorola/sm6375-common",
+    "branch": "lineage-24.0-6.1",
+    "remote": "github"
+  },
+  {
+    "repository": "Motorola-Sedona61/android_device_motorola_bangkk-kernel",
+    "target_path": "device/motorola/bangkk-kernel",
+    "branch": "lineage-24.0",
+    "remote": "github"
+  },
+  {
+    "repository": "Redwood-AOSP/android_hardware_dolby",
+    "target_path": "hardware/dolby",
+    "branch": "moto/dolby-dolbyvision",
+    "remote": "github"
+  },
+  {
+    "repository": "TogoFire/packages_apps_ViPER4AndroidFX",
+    "target_path": "packages/apps/ViPER4AndroidFX",
+    "branch": "v4a",
+    "remote": "github"
+  }
+]
