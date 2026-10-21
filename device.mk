@@ -53,6 +53,28 @@ $(call inherit-product, frameworks/native/build/phone-xhdpi-6144-dalvik-heap.mk)
 # Inherit from motorola sm6375-common
 $(call inherit-product, device/motorola/sm6375-common/common.mk)
 
+# Dolby UI and service. The MotoCamera extraction owns the shared Motorola
+# framework and settings packages on this device.
+PRODUCT_PACKAGES += \
+    MotoDolbyDax3 \
+    daxService \
+    com.motorola.frameworks.core.addon \
+    moto-checkin \
+    moto
+
+BANGKK_DOLBY_XML := \
+    permissions/com.motorola.frameworks.core.addon.xml \
+    permissions/com.motorola.software.dolbyui.xml \
+    permissions/moto-checkin.xml \
+    permissions/moto.xml \
+    permissions/privapp-com.dolby.daxservice.xml \
+    permissions/privapp-com.motorola.dolby.dolbyui.xml \
+    sysconfig/config-com.dolby.daxservice.xml \
+    sysconfig/config-com.motorola.dolby.dolbyui.xml
+
+PRODUCT_COPY_FILES += $(foreach f,$(BANGKK_DOLBY_XML),\
+    hardware/dolby/proprietary/system_ext/etc/$(f):$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/$(f))
+
 # Overlays
 PRODUCT_PACKAGES += \
     FrameworksResDevice \
